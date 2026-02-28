@@ -1,0 +1,192 @@
+:root {
+  --Teal-500: hsl(179, 62%, 43%);
+  --Teal-400: hsl(179, 62%, 48%);
+  --Green-400: hsl(71, 73%, 54%);
+  --Teal-100: hsl(204, 43%, 93%);
+  --Gray-500: hsl(218, 22%, 67%);
+  --White: hsl(0, 0%, 100%);
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  background-color: var(--Teal-100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* CARD */
+.card {
+  width: 311px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  box-sizing: border-box;
+}
+
+.content {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Gap-kii asalka ahaa */
+}
+
+.header {
+  display: flex;
+  gap: 24px;
+}
+
+.Description {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.SubscriptionTitleContainer {
+  display: flex;
+  gap: 16px;
+}
+
+.Subscription {
+  display: flex;
+  flex-direction: column;
+
+  margin-left: -40px;
+  margin-right: -40px;
+  margin-bottom: -40px;
+}
+
+.SubscriptionDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--Teal-500);
+}
+
+/* LEFT SIDE */
+.SubscriptionPrice {
+  background-color: var(--Teal-500);
+  color: var(--White);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.MonthlySubscription {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+.PriceBreakdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-29 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.permonth {
+  color: hsl(179, 47%, 75%);
+  margin: 0;
+}
+
+.SignUpButtonContainer {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 5px;
+  flex-direction: row;
+  align-items: center;
+}
+
+.signup {
+  background-color: var(--Green-400);
+  border: none;
+  padding: 14px;
+  color: white;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.WhyUsContainer {
+  display: flex;
+  gap: 8px;
+  padding: 0px;
+}
+
+.WhyUsDetailsContainer {
+  display: flex;
+  gap: 16px;
+}
+
+.why {
+  background-color: var(--Teal-400);
+  color: white;
+  padding: 24px;
+  flex: 1; /* Hubi inay isle'ekaadaan desktop-ka */
+}
+
+.industry {
+  color: hsl(179, 47%, 85%);
+  line-height: 1.6;
+}
+
+/* TEXT PRESETS */
+.text-preset-2 {
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--Teal-500);
+  margin: 0;
+}
+
+.text-preset-3 {
+  font-weight: 700;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.text-preset-4 {
+  font-size: 16px;
+  color: var(--Gray-500);
+  line-height: 1.6;
+}
+
+.green {
+  color: var(--Green-400);
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  .card {
+    width: 635px;
+  }
+
+  .Subscription {
+    flex-direction: row;
+    align-items: stretch; /* Si labada dhinac u dherer koraan */
+  }
+
+  .SubscriptionDetails,
+  .why {
+    width: 50%;
+  }
+
+  .SubscriptionPrice {
+    padding: 40px;
+  }
+
+  .why {
+    padding: 40px;
+  }
+}
